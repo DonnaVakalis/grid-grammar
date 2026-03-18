@@ -1,0 +1,7 @@
+name: grid-grammar
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - poetry>=2.1,<3

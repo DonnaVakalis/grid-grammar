@@ -1,0 +1,32 @@
+[project]
+name = "grid_grammar"
+version = "0.1.0"
+description = "Tiny ARC playground for constraints, transformations, and DSL search"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+authors = [{ name = "Donna Vakalis" }]
+dependencies = [
+    "numpy>=2.0.0,<3.0.0",
+    "matplotlib>=3.9.0,<4.0.0",
+]
+
+[project.scripts]
+gg-solve = "gg.cli:main"
+
+[tool.poetry]
+packages = [{ include = "gg", from = "src" }]
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+ruff = "^0.11.0"
+ipykernel = "^6.29.5"
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"

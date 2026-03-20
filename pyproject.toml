@@ -14,7 +14,9 @@ dependencies = [
 gg-solve = "gg.cli:main"
 
 [tool.poetry]
+name = "grid-grammar"
 packages = [{ include = "gg", from = "src" }]
+
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^8.3.0"
